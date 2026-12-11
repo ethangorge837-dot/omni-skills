@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "omni-skills-router": {
+      "command": "omni-skills-mcp",
+      "args": []
+    }
+  }
+}

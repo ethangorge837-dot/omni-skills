@@ -1,0 +1,12 @@
+{
+  "name": "omni-skills",
+  "displayName": "Omni-Skills Router & Orchestrator",
+  "version": "0.1.0",
+  "description": "Unified indexer, deduplicator, MCP router, CLI, and Meta-Orchestrator to access 1,000+ AI skills on demand without context bloat.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Route this task to the best skills in my catalog and execute it",
+    "Search my skills catalog for security audit and IDOR hunting",
+    "Show domain statistics and deduplicate my local skills"
+  ]
+}

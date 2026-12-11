@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "omni-skills"
+version = "0.1.0"
+description = "Unified skill indexer, deduplicator, MCP router, CLI, and Antigravity meta-orchestrator plugin for 1,000+ AI agent skills."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+omni-skills = "omni_skills.cli:main"
+omni-skills-mcp = "omni_skills.mcp_server:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
